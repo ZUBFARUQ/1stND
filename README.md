@@ -1,25 +1,35 @@
-# Udacity Data Analyst Nanodegree- Term 1
-My work projectsr for the Nodegree. Including:
-## P0: Explore Weather Trends
-The primarily goal of the project is to get started with data analysis--- extract data, visualized data and analyze datat. 
-Use basic SQL query to extract the temperature data of my city, and make charts visualization to compare and make observation.
+# Udacity Data Analyst Nanodegree - Term 1
 
-[Link to my project](https://github.com/onpillow/Udacity-DAND-Term1/tree/master/p0)
-## P1: Explore US Bikeshare Data
-In this project, I wrote a Python script to create an interactive exprience in the terminal to present statistics for US Bikeshare Data in three major cities. Through the interactive exprience, user would get summary statistics of bike share systems in Chicago, New York City, or Washington.
+This repository contains projects completed during Term 1 of the Udacity Data Analyst Nanodegree. The projects cover various aspects of data analysis, including data extraction, cleaning, exploration, visualization, and A/B testing using SQL and Python.
 
-[Link to my project](https://github.com/onpillow/Udacity-DAND-Term1/tree/master/p1)
+## Projects
 
-## P2: Investigate a TMDb Movie Dataset
-In this project, I analyzed the TMDb movie dataset by using Python libraries NumPy, pandas, and Matplotlib. The dataset, which is originally from [Kaggle](https://www.kaggle.com/tmdb/tmdb-movie-metadata/data), was cleaned and provided by Udacity. The dataset contains 5000+ movies basic information and some metrics that measured can be classified how successful these movies are. These metrics include popularity, revenue and vote average. Basic information are like cast, director, keywords, runtime, genres, etc. The goal for this project is to go through the general data analysis process project. And the research I investigated is focus on finding properties are associated with successful movies as well as some interesting trends like keywords trends by generation.
+### [P0: Explore Weather Trends](./p0)
+**Goal:** Analyze local and global temperature data and compare trends.
+* Extracted data using SQL.
+* Visualized data using line charts.
+* Analyzed trends to compare local weather patterns with global averages.
 
-[Link to my project](https://github.com/onpillow/Udacity-DAND-Term1/tree/master/p2)
+### [P1: Explore US Bikeshare Data](./p1)
+**Goal:** Use Python to explore data related to bike share systems for three major cities in the United States: Chicago, New York City, and Washington.
+* Created an interactive terminal experience using Python.
+* Calculated summary statistics (e.g., popular travel times, stations, trip duration, user demographics).
+* Implemented user input handling to filter data by city, month, and day of the week.
 
-[Link to my blog article for the project](https://medium.com/@onpillow/01-investigate-tmdb-movie-dataset-python-data-analysis-project-part-1-data-wrangling-3d2b55ea7714)
+### [P2: Investigate a TMDb Movie Dataset](./p2)
+**Goal:** Investigate a dataset of over 5,000 movies to find properties associated with successful movies.
+* Utilized Python libraries (NumPy, pandas, Matplotlib) for data analysis.
+* Cleaned and organized the dataset.
+* Performed exploratory data analysis to answer questions about popularity, revenue, vote averages, and genre trends.
+* [View Notebook](./p2/Investigate_a_Dataset.ipynb) | [Read Blog Article](https://medium.com/@onpillow/01-investigate-tmdb-movie-dataset-python-data-analysis-project-part-1-data-wrangling-3d2b55ea7714)
 
-## P3: Analyze A/B Test Results
+### [P3: Analyze A/B Test Results](./p3)
+**Goal:** Analyze the results of an A/B test run by an e-commerce website to decide whether to implement a new page design.
+* Performed a two-tailed hypothesis test.
+* Used Bootstrap Sampling to simulate the sampling distribution.
+* Conducted Z-tests and Logistic Regression to confirm results.
+* Analyzed the impact of other variables, such as user country, on conversion rates.
+* [View Notebook](./p3/Analyze_ab_test_results_notebook.ipynb)
 
-In this project, I demonstrated a A/B Test for a e-commerce company's website to decide whether they should implement their new page or keep the old page. Using the data with groups of control, treatment and their conversion, I performed the two-tailed hypothesis test and regression approach to determine results. The technique was primary using Python and I used the Boostrate Sampling method to perform the hypothesis test. Besides, I also demonstrated z-test to comoare the results. The regression method was Logit Regression, and the goal was to see if there is a significant difference in conversion based on which page a customer receives.
-
-[Link to my project](https://github.com/onpillow/Udacity-DAND-Term1/tree/master/p3)
-
+## License
+Each project in this repository is licensed under the MIT License. See the `LICENSE` file in each project directory for details.
